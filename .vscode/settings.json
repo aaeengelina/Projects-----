@@ -1,0 +1,22 @@
+{
+    "C_Cpp.default.compileCommands": [
+        "${workspaceFolder}/PHC/compile_commands.json"
+    ],
+    "C_Cpp.default.compilerPath": "${env:USERPROFILE}/.platformio/packages/toolchain-gccarmnoneeabi@1.70201.0/bin/arm-none-eabi-gcc.exe",
+    "C_Cpp.default.compilerArgs": ["-mthumb", "-mcpu=cortex-m3"],
+    "C_Cpp.default.intelliSenseMode": "windows-gcc-arm",
+    "C_Cpp.default.cStandard": "c11",
+    "C_Cpp.default.includePath": [
+        "${workspaceFolder}/PHC/Core/Inc",
+        "${env:USERPROFILE}/.platformio/packages/framework-stm32cubef1/Drivers/CMSIS/Include",
+        "${env:USERPROFILE}/.platformio/packages/framework-stm32cubef1/Drivers/CMSIS/Device/ST/STM32F1xx/Include",
+        "${env:USERPROFILE}/.platformio/packages/framework-stm32cubef1/Drivers/STM32F1xx_HAL_Driver/Inc"
+    ],
+    "C_Cpp.default.defines": [
+        "PLATFORMIO=60200",
+        "STM32F103xB",
+        "STM32F1",
+        "USE_HAL_DRIVER",
+        "F_CPU=72000000L"
+    ]
+}
